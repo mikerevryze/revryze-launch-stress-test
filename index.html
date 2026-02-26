@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revryze — Prelaunch Revenue Audit</title>
+  <meta name="description" content="Executive prelaunch revenue stress test for franchise owners and franchisors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>" />
+</head>
+<body>
+  <div id="app">
+    <div id="narration-toggle" class="narration-toggle" title="Toggle voice narration">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path class="sound-wave-1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path class="sound-wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+      <span class="narration-label">Narration</span>
+    </div>
+
+    <div id="progress-bar" class="progress-bar">
+      <div class="progress-fill"></div>
+      <div class="progress-steps"></div>
+    </div>
+
+    <main id="screen-container" class="screen-container">
+      <!-- Screens injected dynamically -->
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
